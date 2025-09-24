@@ -36,6 +36,6 @@ A complete full-stack application for managing student information with a RESTfu
 ### Backend Setup
 1. Navigate to backend directory:
    ```bash
-   cd backend
+   cd student-management-api
 
 
